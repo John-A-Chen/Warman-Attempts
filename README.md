@@ -2,7 +2,7 @@
 
 My two goes at the Warman design-and-build challenge. The first was for a subject and did not work. The second I designed for myself, to do it properly.
 
-![The second robot](render/2025/Isometric%20View.png)
+![The second robot](docs/media/2025/Isometric%20View.png)
 
 [Read the full write-up on my portfolio](https://john-a-chen.github.io/projects/warman-attempts.html)
 
@@ -24,8 +24,9 @@ Mostly plywood, with much less 3D printing. It was not for marks.
 
 ```text
 cad/       SolidWorks files, sorted by year
-render/    renders, photos and sketches, sorted by year
-drawing/   PDF drawings for the 2024 robot
+docs/
+  media/     renders, photos and sketches, sorted by year
+  drawings/  PDF drawings for the 2024 robot
 ```
 
 ## What comes next
